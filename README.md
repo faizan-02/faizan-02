@@ -18,9 +18,24 @@ I care about clean code, solid architecture, and shipping products that actually
 
 ### Rapidfire
 
-| | |
-|---|---|
-| 🔭 Currently building **[HydraBytes](https://www.hydrabytes.tech)** — a full-stack SaaS platform for an IT agency.<br><br>🌱 Exploring AI integration, LLMs, and production-grade system design.<br><br>👯 Open to collaborating on impactful open-source or startup projects.<br><br>⚡ Fun fact: I spend more time thinking about architecture than writing code — because a solid approach leads to better solutions! | <img src="https://user-images.githubusercontent.com/74038190/229223263-cf2e4b07-2615-4f87-9c38-e37600f8381a.gif" width="280" /> |
+<table>
+<tr>
+<td valign="top" width="60%">
+
+🔭 Currently building **[HydraBytes](https://www.hydrabytes.tech)** — a full-stack SaaS platform for an IT agency.
+
+🌱 Exploring AI integration, LLMs, and production-grade system design.
+
+👯 Open to collaborating on impactful open-source or startup projects.
+
+⚡ Fun fact: I spend more time thinking about architecture than writing code — because a solid approach leads to better solutions!
+
+</td>
+<td valign="top">
+<img src="https://user-images.githubusercontent.com/74038190/229223263-cf2e4b07-2615-4f87-9c38-e37600f8381a.gif" width="280" />
+</td>
+</tr>
+</table>
 
 ---
 
