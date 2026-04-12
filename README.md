@@ -43,16 +43,10 @@ I care about clean code, solid architecture, and shipping products that actually
 ### Languages and Tools
 
 <p align="left">
-<img src="https://skillicons.dev/icons?i=nextjs,react,ts,nodejs,python,tailwind,prisma,postgres,mongodb,git,github,vercel,docker,linux,bash" />
+<img src="https://skillicons.dev/icons?i=nextjs,react,ts,nodejs,python,tailwind,prisma,postgres,mongodb,git,github,vercel,docker,linux,bash,wireshark,burpsuite" />
 </p>
 
-<p align="left">
-  <img src="https://img.shields.io/badge/Nmap-0E83CD?style=for-the-badge&logo=nmap&logoColor=white" />
-  <img src="https://img.shields.io/badge/Metasploit-2596CD?style=for-the-badge&logo=metasploit&logoColor=white" />
-  <img src="https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white" />
-  <img src="https://img.shields.io/badge/Burp%20Suite-FF6633?style=for-the-badge&logo=burpsuite&logoColor=white" />
-  <img src="https://img.shields.io/badge/Hydra-4B0082?style=for-the-badge&logoColor=white" />
-</p>
+**Security Tools:** Nmap &nbsp;|&nbsp; Metasploit &nbsp;|&nbsp; Hydra (THC) &nbsp;|&nbsp; Kali Linux
 
 ---
 
