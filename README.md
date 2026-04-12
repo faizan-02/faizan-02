@@ -1,3 +1,7 @@
+<div align="center">
+  <img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="900" />
+</div>
+
 # Hi 👋, I'm Faizan Jawad!
 
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:faizanjawad02@Gmail.com)
@@ -23,13 +27,13 @@ I care about clean code, solid architecture, and shipping products that actually
 <tr>
 <td valign="top" width="60%">
 
-🔭 Currently building **[HydraBytes](https://www.hydrabytes.tech)** a full-stack SaaS platform for an IT agency.
+🔭 Currently building **[HydraBytes](https://www.hydrabytes.tech)** — a full-stack SaaS platform for an IT agency.
 
 🌱 Exploring AI integration, LLMs, and production-grade system design.
 
 👯 Open to collaborating on impactful open-source or startup projects.
 
-⚡ Fun fact: I spend more time thinking about architecture than writing code because a solid approach leads to better solutions!
+⚡ Fun fact: I spend more time thinking about architecture than writing code — because a solid approach leads to better solutions!
 
 </td>
 <td valign="top">
