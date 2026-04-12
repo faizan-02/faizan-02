@@ -8,7 +8,7 @@
 
 ### Glad to see you here!
 
-I am an IT graduate from Bahria University Islamabad with a CGPA of 3.5+ and a strong focus on full-stack development and cybersecurity. I co-founded **[HydraBytes](https://www.hydrabytes.tech)** — an Islamabad-based IT startup building web applications, mobile apps, and AI/ML solutions for clients worldwide.
+I am an IT graduate from Bahria University Islamabad with a CGPA of 3.5+ and a strong focus on full-stack development and cybersecurity. I co-founded **[HydraBytes](https://www.hydrabytes.tech)** an Islamabad-based IT startup building web applications, mobile apps, and AI/ML solutions for clients worldwide.
 
 My core stack is Next.js, React, TypeScript, and Node.js on the frontend/backend, with Python for AI/ML work. I also have hands-on cybersecurity experience through TryHackMe, including the Jr Penetration Tester path.
 
@@ -18,8 +18,7 @@ I care about clean code, solid architecture, and shipping products that actually
 
 ### Rapidfire
 
-| | |
-|---|---|
+
 | 🔭 Currently building **[HydraBytes](https://www.hydrabytes.tech)** — a full-stack SaaS platform | <img src="https://user-images.githubusercontent.com/74038190/229223263-cf2e4b07-2615-4f87-9c38-e37600f8381a.gif" width="280" /> |
 | 🌱 Exploring AI integration, LLMs, and production-grade system design | |
 | 👯 Open to collaborating on impactful open-source or startup projects | |
