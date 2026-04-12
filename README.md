@@ -25,13 +25,13 @@ I care about clean code, solid architecture, and shipping products that actually
 <tr>
 <td valign="top" width="60%">
 
-🔭 Currently building **[HydraBytes](https://www.hydrabytes.tech)** — a full-stack SaaS platform for an IT agency.
+🔭 Currently building **[HydraBytes](https://www.hydrabytes.tech)** a full-stack SaaS platform for an IT agency.
 
 🌱 Exploring AI integration, LLMs, and production-grade system design.
 
 👯 Open to collaborating on impactful open-source or startup projects.
 
-⚡ Fun fact: I spend more time thinking about architecture than writing code — because a solid approach leads to better solutions!
+⚡ Fun fact: I spend more time thinking about architecture than writing code because a solid approach leads to better solutions!
 
 </td>
 <td valign="top">
