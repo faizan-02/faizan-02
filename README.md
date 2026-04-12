@@ -2,8 +2,8 @@
 <h3 align="center">Full-Stack Developer and Co-founder at HydraBytes</h3>
 
 <p align="center">
-  <a href="mailto:hydrabytes4@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
-  <a href="https://www.linkedin.com/company/hydrabytes4/" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+  <a href="mailto:faizanjawad02@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+  <a href="https://www.linkedin.com/in/faizanjawadahmed/" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
   <a href="https://www.hydrabytes.tech" target="_blank"><img src="https://img.shields.io/badge/HydraBytes-7c3aed?style=for-the-badge&logo=vercel&logoColor=white" /></a>
 </p>
 
