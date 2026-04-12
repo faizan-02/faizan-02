@@ -43,10 +43,8 @@ I care about clean code, solid architecture, and shipping products that actually
 ### Languages and Tools
 
 <p align="left">
-<img src="https://skillicons.dev/icons?i=nextjs,react,ts,nodejs,python,tailwind,prisma,postgres,mongodb,git,github,vercel,docker,linux,bash,wireshark,burpsuite" />
+<img src="https://skillicons.dev/icons?i=nextjs,react,ts,nodejs,python,tailwind,prisma,postgres,mongodb,git,github,vercel,docker,linux,bash" />
 </p>
-
-**Security Tools:** Nmap &nbsp;|&nbsp; Metasploit &nbsp;|&nbsp; Hydra (THC) &nbsp;|&nbsp; Kali Linux
 
 ---
 
