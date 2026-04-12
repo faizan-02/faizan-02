@@ -1,14 +1,14 @@
 # Hi 👋, I'm Faizan Jawad!
 
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:hydrabytes4@gmail.com)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/company/hydrabytes4/)
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:faizanjawad02@Gmail.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/faizanjawadahmed/)
 [![HydraBytes](https://img.shields.io/badge/HydraBytes-7c3aed?style=for-the-badge&logo=vercel&logoColor=white)](https://www.hydrabytes.tech)
 
 ---
 
 ### Glad to see you here!
 
-I am an IT graduate from Bahria University Islamabad with a strong focus on full-stack development and cybersecurity. I co-founded **[HydraBytes](https://www.hydrabytes.tech)** — an Islamabad-based IT startup building web applications, mobile apps, and AI/ML solutions for clients worldwide.
+I am an IT graduate from Bahria University Islamabad with a CGPA of 3.5+ and a strong focus on full-stack development and cybersecurity. I co-founded **[HydraBytes](https://www.hydrabytes.tech)** — an Islamabad-based IT startup building web applications, mobile apps, and AI/ML solutions for clients worldwide.
 
 My core stack is Next.js, React, TypeScript, and Node.js on the frontend/backend, with Python for AI/ML work. I also have hands-on cybersecurity experience through TryHackMe, including the Jr Penetration Tester path.
 
