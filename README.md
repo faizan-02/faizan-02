@@ -23,13 +23,13 @@ I care about clean code, solid architecture, and shipping products that actually
 <tr>
 <td valign="top" width="60%">
 
-🔭 Currently building **[HydraBytes](https://www.hydrabytes.tech)** a full-stack SaaS platform for an IT agency.
+🔭 Currently building **[HydraBytes](https://www.hydrabytes.tech)** — a full-stack SaaS platform for an IT agency.
 
 🌱 Exploring AI integration, LLMs, and production-grade system design.
 
 👯 Open to collaborating on impactful open-source or startup projects.
 
-⚡ Fun fact: I spend more time thinking about architecture than writing code because a solid approach leads to better solutions!
+⚡ Fun fact: I spend more time thinking about architecture than writing code — because a solid approach leads to better solutions!
 
 </td>
 <td valign="top">
@@ -44,6 +44,14 @@ I care about clean code, solid architecture, and shipping products that actually
 
 <p align="left">
 <img src="https://skillicons.dev/icons?i=nextjs,react,ts,nodejs,python,tailwind,prisma,postgres,mongodb,git,github,vercel,docker,linux,bash" />
+</p>
+
+<p align="left">
+  <img src="https://img.shields.io/badge/Nmap-0E83CD?style=for-the-badge&logo=nmap&logoColor=white" />
+  <img src="https://img.shields.io/badge/Metasploit-2596CD?style=for-the-badge&logo=metasploit&logoColor=white" />
+  <img src="https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white" />
+  <img src="https://img.shields.io/badge/Burp%20Suite-FF6633?style=for-the-badge&logo=burpsuite&logoColor=white" />
+  <img src="https://img.shields.io/badge/Hydra-4B0082?style=for-the-badge&logoColor=white" />
 </p>
 
 ---
