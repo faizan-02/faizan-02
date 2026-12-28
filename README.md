@@ -3,7 +3,7 @@
 # Hi 👋, I'm Faizan Jawad!
 
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:faizanjawad02@Gmail.com)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/faizanjawadahmed/)
+[![LinkedIn](assets/linkedin-badge.svg)](https://www.linkedin.com/in/faizanjawadahmed/)
 [![HydraBytes](assets/hydrabytes-badge.svg)](https://www.hydrabytes.tech)
 [![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/thehydrabytes)
 
