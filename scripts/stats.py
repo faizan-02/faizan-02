@@ -73,7 +73,7 @@ def summarise(data):
     contributions = user["contributionsCollection"]
     stats = [
         (contributions["contributionCalendar"]["totalContributions"], "contributions", "in the last year"),
-        (contributions["totalCommitContributions"], "commits", "in the last year"),
+        (contributions["totalCommitContributions"], "public commits", "in the last year"),
         (len(repos), "public repositories", ""),
         (user["createdAt"][:4], "joined GitHub", ""),
     ]
