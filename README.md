@@ -53,8 +53,14 @@ I care about clean code, solid architecture, and shipping products that actually
 ### GitHub Stats
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=faizan-02&show_icons=true&theme=tokyonight&hide_border=true" height="160" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=faizan-02&layout=compact&theme=tokyonight&hide_border=true" height="160" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/faizan-02/faizan-02/main/assets/activity-dark.svg" />
+    <img src="https://raw.githubusercontent.com/faizan-02/faizan-02/main/assets/activity-light.svg" alt="GitHub activity in the last year" width="49%" />
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/faizan-02/faizan-02/main/assets/languages-dark.svg" />
+    <img src="https://raw.githubusercontent.com/faizan-02/faizan-02/main/assets/languages-light.svg" alt="Languages in my public code" width="49%" />
+  </picture>
 </p>
 
 ---
